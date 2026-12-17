@@ -1,0 +1,4 @@
+# Local-only artefacts, never published
+micocina-assets.zip
+ASSETS-MANIFEST.json
+.github/
